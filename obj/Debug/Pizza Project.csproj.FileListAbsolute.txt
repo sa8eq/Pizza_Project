@@ -1,0 +1,20 @@
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project\bin\Debug\Pizza Project.exe.config
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project\bin\Debug\Pizza Project.exe
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project\bin\Debug\Pizza Project.pdb
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project\obj\Debug\Pizza Project.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project\obj\Debug\Pizza_Project.Form1.resources
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project\obj\Debug\Pizza_Project.Properties.Resources.resources
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project\obj\Debug\Pizza Project.csproj.GenerateResource.cache
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project\obj\Debug\Pizza Project.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project\obj\Debug\Pizza Project.exe
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project\obj\Debug\Pizza Project.pdb
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project 2\obj\Debug\Pizza Project.csproj.AssemblyReference.cache
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project 2\obj\Debug\Pizza_Project.Form1.resources
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project 2\obj\Debug\Pizza Project.csproj.GenerateResource.cache
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project 2\bin\Debug\Pizza Project.exe.config
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project 2\bin\Debug\Pizza Project.exe
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project 2\bin\Debug\Pizza Project.pdb
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project 2\obj\Debug\Pizza_Project.Properties.Resources.resources
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project 2\obj\Debug\Pizza Project.csproj.CoreCompileInputs.cache
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project 2\obj\Debug\Pizza Project.exe
+C:\Users\sadeq\Desktop\خارطة الطريق\C# Courses\Course 14\Pizza Project 2\obj\Debug\Pizza Project.pdb
